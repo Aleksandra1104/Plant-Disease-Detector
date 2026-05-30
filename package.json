@@ -4,15 +4,24 @@
   "main": "index.js",
   "scripts": {
     "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
     "web": "expo start --web"
   },
   "dependencies": {
+    "buffer": "^6.0.3",
     "expo": "~55.0.25",
+    "expo-build-properties": "~55.0.14",
+    "expo-camera": "~55.0.19",
+    "expo-dev-client": "~55.0.35",
+    "expo-file-system": "~55.0.21",
+    "expo-image-manipulator": "~55.0.17",
+    "expo-image-picker": "~55.0.20",
     "expo-status-bar": "~55.0.6",
+    "jpeg-js": "^0.4.4",
     "react": "19.2.0",
-    "react-native": "0.83.6"
+    "react-native": "0.83.6",
+    "react-native-fast-tflite": "^2.0.0"
   },
   "private": true
 }
