@@ -63,14 +63,11 @@ eas build --profile preview --platform all
 eas build --profile production --platform all
 ```
 
-## Model
-
-The TFLite model (`assets/model/plant_disease_model.tflite`) is a PyTorch model converted to TFLite. It expects:
-
-- Input: `Float32[1, 3, 224, 224]` — channels-first (NCHW), ImageNet-normalized
-- Output: `Float32[1, 38]` — raw logits for 38 classes
-
-Class names are stored in `assets/model/classes.json` and follow the format `Plant___Disease` (e.g. `Tomato___Early_blight`).
+### Model file
+The TFLite model (44.8MB) is not included in the repository due to file size.
+Download `plant_disease_model.tflite` from the
+[v1.0.0 release](https://github.com/Aleksandra1104/Plant-Disease-Detector/releases/tag/v1.0.0)
+and place it at `assets/model/plant_disease_model.tflite` before building.
 
 ## Permissions
 
